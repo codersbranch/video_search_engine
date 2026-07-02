@@ -83,8 +83,8 @@ project/
 Clone the repository:
 
 ```bash
-git clone <repository-url>
-cd <repository-folder>
+git clone git@github.com:codersbranch/video_search_engine.git
+cd video_search_engine
 ```
 
 Install dependencies:
