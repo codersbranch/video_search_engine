@@ -1,0 +1,10 @@
+streamlit
+opencv-python
+faiss-cpu
+open-clip-torch
+torch
+torchvision
+torchaudio
+numpy
+pillow
+tqdm
