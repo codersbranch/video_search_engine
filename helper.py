@@ -14,7 +14,7 @@ from tqdm import tqdm
 # CONFIG
 # ====================================================
 
-VIDEO_FOLDER = r"D:\Channel\Code\videosearch\videos"
+VIDEO_FOLDER = r""
 
 THUMBNAIL_FOLDER = "thumbnails"
 
